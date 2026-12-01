@@ -1,8 +1,8 @@
 # 🔥 Emberfall Isle — a survival game
 
 [![make.fun bounty](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![rank](https://make.fun/badge/best-survival-game-20261130-2200/jjh387340-code/emberfall-isle-survival/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![reward](https://make.fun/badge/best-survival-game-20261130-2200/jjh387340-code/emberfall-isle-survival/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/jjh387340-code/emberfall-isle/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/jjh387340-code/emberfall-isle/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
 
 You washed ashore on **Emberfall Isle** with nothing but an axe and a rumour of
 rescue. Survive **five days**, gather, craft, fight the night — and light the
