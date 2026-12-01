@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Isle — demo</title>
+<style>
+  body { margin: 0; background: #101623; color: #f2ede0; font: 16px/1.55 system-ui, sans-serif; }
+  header { padding: 36px 24px 8px; text-align: center; }
+  h1 { color: #ffd166; margin: 0 0 6px; font-size: 40px; }
+  p { max-width: 720px; margin: 10px auto; }
+  .cta { display: inline-block; margin: 14px 0 4px; background: #ffd166; color: #1c1503; font-weight: 700;
+         padding: 12px 26px; border-radius: 10px; text-decoration: none; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 1060px; margin: 22px auto; padding: 0 16px; }
+  figure { margin: 0; }
+  img { width: 100%; display: block; border-radius: 10px; border: 1px solid #2c3850; }
+  figcaption { padding: 8px 2px; color: #c9d2e0; font-size: 14px; }
+  .keys { max-width: 720px; margin: 0 auto 40px; padding: 0 16px; color: #c9d2e0; }
+  code { background: #1c2637; padding: 1px 6px; border-radius: 5px; color: #ffd166; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🔥 Emberfall Isle</h1>
+  <p>You washed ashore with nothing but an axe and a rumour of rescue. Survive five days,
+     gather, craft, fight the night — and light the signal fire before the dawn of day 6.</p>
+  <a class="cta" href="game/index.html">▶ Play the game</a>
+  <p style="color:#9fb0c8;font-size:14px">Desktop Chrome · keyboard &amp; mouse · fully offline, no build step</p>
+</header>
+<div class="grid">
+  <figure><img src="screenshots/1-day.jpg" alt="Midday on Emberfall Isle: the survivor by a lit campfire, inventory full of gathered wood and berries, a wolf at the tree line"><figcaption><b>Day 1, midday</b> — campfire built, wood and berries gathered, a wolf already watching from the trees.</figcaption></figure>
+  <figure><img src="screenshots/2-night.jpg" alt="Night on Emberfall Isle: darkness, torch light, wolves closing in on the campfire"><figcaption><b>Night</b> — torch lit, wolves closing in on the firelight. Warmth and health are falling.</figcaption></figure>
+  <figure><img src="screenshots/3-craft.jpg" alt="Crafting panel open: campfire, torch, spear, shelter, bandage, cooked meat and signal fire recipes"><figcaption><b>Crafting</b> — seven recipes turn gathered wood, stone and fibre into survival. Shelter built, signal fire in reach.</figcaption></figure>
+  <figure><img src="screenshots/4-rescue.jpg" alt="Dawn of day 6: the signal fire burns on the stone ring and the rescue boat arrives"><figcaption><b>Rescue dawn</b> — the signal fire is lit on the stone ring. Survive to day 6 and the boat comes.</figcaption></figure>
+</div>
+<div class="keys">
+  <p><code>WASD</code> move · <code>Shift</code> sprint · <code>E</code> gather / chop / drink ·
+     <code>Space</code> attack · <code>C</code> crafting · <code>1/2/5</code> eat / heal ·
+     <code>4</code> torch · <code>H</code> help · <code>P</code> pause · <code>M</code> sound</p>
+  <p>Health, hunger, thirst and warmth on the HUD · day/night cycle · wolves at night, boars by day,
+     rainstorms · win by lighting the signal fire and living to the dawn of day 6.</p>
+</div>
+</body>
+</html>
